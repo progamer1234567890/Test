@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neo Rift: Skyrun</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div class="brand">
+        <span class="logo">Neo Rift</span>
+        <span class="tag">Skyrun Protocol</span>
+      </div>
+      <div class="stats">
+        <div><span class="label">Score</span><span id="score">00000</span></div>
+        <div><span class="label">Combo</span><span id="combo">x1</span></div>
+        <div><span class="label">Boost</span><span id="boost">100%</span></div>
+      </div>
+      <div class="objective" id="objective">Reach 2500m and harvest 8 energy cores.</div>
+      <div class="controls">
+        <div>WASD / Arrows: Move</div>
+        <div>Space: Jump · Shift: Dash · Mouse: Camera orbit</div>
+      </div>
+    </div>
+    <div id="overlay">
+      <div class="title">Neo Rift: Skyrun</div>
+      <p>
+        Glide through the rift, chain energy cores, and outrun the collapse.
+      </p>
+      <button id="start">Engage Run</button>
+    </div>
+    <canvas id="game"></canvas>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
