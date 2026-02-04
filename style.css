@@ -1,0 +1,140 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at top, #0c1024 0%, #05060e 55%, #010101 100%);
+  overflow: hidden;
+  height: 100vh;
+  color: #e9f1ff;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#ui {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 3;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.brand .logo {
+  font-size: 28px;
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(93, 154, 255, 0.6);
+}
+
+.brand .tag {
+  font-size: 12px;
+  color: #97b8ff;
+}
+
+.stats {
+  display: flex;
+  gap: 32px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.stats div {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  text-shadow: 0 0 15px rgba(60, 198, 255, 0.35);
+}
+
+.stats .label {
+  font-size: 12px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+#objective {
+  font-size: 14px;
+  max-width: 360px;
+  line-height: 1.4;
+  color: #cfe4ff;
+  text-shadow: 0 0 12px rgba(40, 120, 255, 0.4);
+}
+
+.controls {
+  font-size: 12px;
+  opacity: 0.75;
+  letter-spacing: 0.08em;
+}
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 6, 15, 0.86);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 24px;
+  z-index: 4;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+#overlay.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+#overlay .title {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #e7f2ff;
+  text-shadow: 0 0 40px rgba(80, 160, 255, 0.8);
+}
+
+#overlay p {
+  max-width: 480px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #b5c6ff;
+}
+
+#start {
+  border: none;
+  background: linear-gradient(120deg, #3c6bff, #50f1ff);
+  color: #0a0f1d;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px 32px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 0 30px rgba(80, 241, 255, 0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+#start:hover {
+  transform: translateY(-1px);
+}
